@@ -1,0 +1,21 @@
+# SA-NPU-1 Official VHDL-2008 Compilation Order (Task SKL-T02)
+# Packages first, then leaf datapath/control modules, then sa_top, then board wrapper.
+04_rtl/common/sa_types_pkg.vhd
+04_rtl/common/sa_params_pkg.vhd
+04_rtl/input/sa_input_if.vhd
+04_rtl/input/sa_input_buffer.vhd
+04_rtl/memory/sa_weight_mem.vhd
+04_rtl/memory/sa_bias_mem.vhd
+04_rtl/memory/sa_result_buffer.vhd
+04_rtl/address/sa_addr_gen.vhd
+04_rtl/mac/sa_multiplier.vhd
+04_rtl/mac/sa_accumulator.vhd
+04_rtl/mac/sa_mac.vhd
+04_rtl/activation/sa_activation.vhd
+04_rtl/control/sa_ctrl.vhd
+04_rtl/output/sa_classifier.vhd
+04_rtl/output/sa_output_if.vhd
+04_rtl/top/sa_top.vhd
+11_board/sa_uart_rx.vhd
+11_board/sa_uart_tx.vhd
+11_board/sa_board_top.vhd
