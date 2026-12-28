@@ -33,7 +33,7 @@ python3 check_contracts.py
 
 The testbenches cover input synchronization and buffering, weight/bias memories, result buffering, address generation, multiplier/accumulator/MAC, activation and requantization, controller, classifier, output interface, top-level XOR inference, and board UART behavior.
 
-The checked-in regression summary reports 19/19 RTL units compiled, 15/15 self-checking testbenches passed, and 97-cycle core inference at 50 MHz. I ran the contract checker locally: 49 connections, 123 ports, 1,892 checks passed. The GHDL results are recorded in the archive and were not independently rerun here because GHDL is not installed.
+The checked-in regression summary reports 19/19 RTL units compiled, 15/15 self-checking testbenches passed, and 97-cycle core inference at 50 MHz. I ran the contract checker locally: 49 connections, 123 ports, 1,892 checks passed. The GHDL results are recorded in the checked-in project summaries and were not independently rerun here because GHDL is not installed.
 
 ## Hardware status and scope
 
