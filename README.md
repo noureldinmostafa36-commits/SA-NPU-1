@@ -1,6 +1,6 @@
 # SA-NPU-1
 
-SA-NPU-1 is a VHDL-2008 neural-processing-unit project for a quantized 2-4-1 XOR network, targeted at an Intel/Altera Cyclone IV E FPGA. The source bundle is in `SA-NPU-1_Source.zip`.
+SA-NPU-1 is a VHDL-2008 neural-processing-unit project for a quantized 2-4-1 XOR network, targeted at an Intel/Altera Cyclone IV E FPGA. The source archive (`SA-NPU-1_Source.zip`) is not attached to this repository yet; the build and simulation steps below describe the extracted archive.
 
 The implementation is a **single-MAC sequential datapath**, time-multiplexed across the network and controlled by a registered 16-state Moore FSM. It is not a systolic array of processing elements. The implementation uses INT8 weights and activations, an INT16 product, an INT32 accumulator/bias path, fixed-point requantization, and ReLU activation.
 
@@ -41,4 +41,4 @@ The repository includes the board wrapper and Quartus project settings. Quartus 
 
 ## Public bundle contents
 
-The source ZIP includes RTL, testbenches, interface contracts, golden-model and quantization sources, simulation scripts/logs/waveforms, and board wrapper files. Team planning sheets, member-specific PDFs, reports and slides that list teammates' names or student IDs were excluded. Build caches and generated Python bytecode were also left out.
+The source ZIP includes RTL, testbenches, interface contracts, golden-model and quantization sources, simulation scripts with the checked-in regression summary, and board wrapper files. Waveform dumps (`.ghw`/`.vcd`) and the per-test simulation logs are not shipped because of their size; running the regression script regenerates them in `08_simulation/` and `09_waveforms/`. Team planning sheets, member-specific PDFs, reports and slides that list teammates' names or student IDs were excluded. Build caches and generated Python bytecode were also left out.
